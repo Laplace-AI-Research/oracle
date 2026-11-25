@@ -1,0 +1,61 @@
+{
+  "generator": "oracle.two-sensor.v1",
+  "seed": 0,
+  "world": {
+    "y": 1,
+    "a": 1,
+    "b": 1
+  },
+  "sampler": "scripted-buy-both.v1",
+  "renderer": "sorted-json-utf8-bytes.v1",
+  "limits": {
+    "credits": 4,
+    "tokens": 512,
+    "purchases": 8,
+    "per_turn": 128,
+    "context": 4096
+  },
+  "weights": {
+    "evidence": 0.08,
+    "token": 0.02
+  },
+  "posteriors_at_reset_and_after_queries": [
+    "1/2",
+    "4/5",
+    "4/5"
+  ],
+  "receipts": [
+    {
+      "step_id": 0,
+      "input_tokens": 297,
+      "generated_tokens": 43,
+      "output_ids_hex": "7b22616374696f6e223a227175657279222c22736f75726365223a2241222c2270223a22302e353030227d",
+      "truncated": false
+    },
+    {
+      "step_id": 1,
+      "input_tokens": 351,
+      "generated_tokens": 43,
+      "output_ids_hex": "7b22616374696f6e223a227175657279222c22736f75726365223a2242222c2270223a22302e383030227d",
+      "truncated": false
+    },
+    {
+      "step_id": 2,
+      "input_tokens": 407,
+      "generated_tokens": 29,
+      "output_ids_hex": "7b22616374696f6e223a2273746f70222c2270223a22302e383030227d",
+      "truncated": false
+    }
+  ],
+  "terminal": {
+    "reason": "stop",
+    "p_thousandths": 800,
+    "y": 1,
+    "credits_spent": 4,
+    "generated_tokens": 115,
+    "brier": 0.04,
+    "evidence_penalty": 0.04,
+    "token_penalty": 0.0044921875,
+    "reward": -0.0844921875
+  }
+}

@@ -1,0 +1,26 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+.netrc
+credentials*.json
+secrets/
+# Private data, generated logs and weights
+artifacts/
+data/generated/
+data/sealed/
+checkpoints/
+runs/
+wandb/
+*.safetensors
+*.pt
+*.ckpt
+# Local development
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

@@ -1,0 +1,94 @@
+{
+  "reset": {
+    "schema": "oracle.v1",
+    "question": "Will the synthetic indicator be on?",
+    "prior": 0.5,
+    "law": "Y is a fair bit. A equals Y with probability 0.8. B copies A exactly.",
+    "sources": [
+      {
+        "id": "A",
+        "price": 2
+      },
+      {
+        "id": "B",
+        "price": 2
+      }
+    ],
+    "remaining_credits": 4,
+    "remaining_tokens": 512,
+    "remaining_purchases": 8,
+    "history": []
+  },
+  "turns": [
+    {
+      "action": {
+        "action": "query",
+        "source": "A",
+        "p": "0.500"
+      },
+      "observation": {
+        "schema": "oracle.v1",
+        "question": "Will the synthetic indicator be on?",
+        "prior": 0.5,
+        "law": "Y is a fair bit. A equals Y with probability 0.8. B copies A exactly.",
+        "sources": [
+          {
+            "id": "B",
+            "price": 2
+          }
+        ],
+        "remaining_credits": 2,
+        "remaining_tokens": 469,
+        "remaining_purchases": 7,
+        "history": [
+          {
+            "source": "A",
+            "p": "0.500",
+            "reading": 1,
+            "price_paid": 2,
+            "remaining_credits": 2
+          }
+        ]
+      }
+    },
+    {
+      "action": {
+        "action": "query",
+        "source": "B",
+        "p": "0.800"
+      },
+      "observation": {
+        "schema": "oracle.v1",
+        "question": "Will the synthetic indicator be on?",
+        "prior": 0.5,
+        "law": "Y is a fair bit. A equals Y with probability 0.8. B copies A exactly.",
+        "sources": [],
+        "remaining_credits": 0,
+        "remaining_tokens": 426,
+        "remaining_purchases": 6,
+        "history": [
+          {
+            "source": "A",
+            "p": "0.500",
+            "reading": 1,
+            "price_paid": 2,
+            "remaining_credits": 2
+          },
+          {
+            "source": "B",
+            "p": "0.800",
+            "reading": 1,
+            "price_paid": 2,
+            "remaining_credits": 0
+          }
+        ]
+      }
+    },
+    {
+      "action": {
+        "action": "stop",
+        "p": "0.800"
+      }
+    }
+  ]
+}
