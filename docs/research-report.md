@@ -1,5 +1,7 @@
 # Laplace Oracle experiment
 
+This report describes the completed private study. Aggregate [scorecard data](results/scorecard.json) are included; raw episode replay requires private artifacts as described in the [reproduction guide](reproducibility.md).
+
 Primary comparison is the paired change in mean net reward after RL on structural holdouts. Larger reward is better. The preregistered practical effect is +0.010.
 
 The six Laplace Oracle adapters form three pairs of supervised models (SFT) and their RL descendants (SFT+RL). Oracle Vega descends from Oracle Lyra, Oracle Altair from Oracle Aquila, and Oracle Deneb from Oracle Cygnus. The [model directory](model-directory.md) links every name to its checkpoint and weights.
@@ -50,7 +52,7 @@ The frozen per-family evaluation counts were `{'iid': {'common': 128, 'independe
 | switch | 226 | +0.00818 | [+0.00390, +0.01254] |
 | xor | 226 | +0.01833 | [+0.01004, +0.02677] |
 
-The world-and-seed interval includes zero. These data leave the direction of the RL effect uncertain.
+The world-and-seed interval includes zero. These data leave the direction of the RL effect uncertain. The prior-only baseline has better OOD net reward than all six trained adapters, including Oracle Altair. The all-evidence row is a privileged diagnostic with free observations, not a deployable acquisition baseline.
 
 ## Duplicate-reading diagnostic
 
@@ -96,7 +98,7 @@ A fixed reference policy buys the cheapest affordable source once at budget four
 
 ## Verification and resources
 
-Independent offline replay reconstructed 23,408 held-out model episodes and 873,764 generated tokens. The frozen model directory and archive include the sampler paths, optimizer states, token receipts and local weight checksums.
+Independent offline replay reconstructed 23,408 held-out model episodes and 873,764 generated tokens. The private frozen model directory and archive include the sampler paths, optimizer states, token receipts and local weight checksums.
 
 At the end of the experiment, before migration to Hugging Face, the account retained 74 checkpoints totaling 7.309 GB. At the provider's gross storage rate of $0.10/GB-month, the projected recurring amount was $0.73/month. This estimate precedes credits and invoicing.
 

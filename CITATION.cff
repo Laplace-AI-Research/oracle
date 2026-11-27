@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this research, cite this repository and the exact revision used."
+title: "Laplace Oracle: Budgeted Synthetic Evidence Acquisition"
+type: software
+authors:
+  - name: "Laplace AI Research"
+repository-code: "https://github.com/Laplace-AI-Research/oracle"
+abstract: "A synthetic binary-world simulator and controlled SFT/RL evidence-acquisition study."
+license:
+  - Apache-2.0
+  - CC-BY-4.0

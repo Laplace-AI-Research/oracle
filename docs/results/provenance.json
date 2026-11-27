@@ -1,0 +1,6 @@
+{
+  "historical_source_archive_sha256": "35299e165c83d5eacf29bdbfb7671001bd8cfb536e3cc4d90be479e7ff709493",
+  "aggregate_scorecard_sha256": "9aae7947e0b2471212cc1f078c1c3d1dd3cc689c2bdde33955c9673d2e1ae83b",
+  "staging_base_revision": "849b0165111d542ec60bd2f9efc9064e043b6083",
+  "scope": "Aggregate results only; original episode reproduction requires private artifacts."
+}

@@ -1,32 +1,45 @@
 # Laplace Oracle
 
-Can a forecaster learn when another observation is worth buying? Oracle is a private LoRA post-training study on Thinking Machines Inkling 2 Mini. In a synthetic world, the policy sees a prior and a menu of priced observations. Each turn it reports a probability and either buys evidence or stops. The simulator knows how the world was generated, so we can score both the final forecast and the decision to keep investigating.
+Can a forecaster learn when another observation is worth buying? Oracle studies evidence acquisition, probability reporting and stopping in synthetic binary worlds. A policy sees a public probability law and a menu of priced observations, then reports a probability and buys evidence or stops.
 
-For example, a sensor with 80% accuracy moves a 50% prior to 80% after a positive reading. A second display wired to that same sensor adds no information. A policy that buys the duplicate or updates to 94% has made a measurable mistake even if it predicts the right outcome.
+A positive 80%-accurate sensor moves a 50% prior to 80%. A second display wired to the same sensor adds no information. Oracle measures both the cost of buying that copy and errors in updating on it.
 
-**Measured results.** Six Inkling 2 Mini adapters completed training and 23,408 frozen evaluation episodes across seven model arms. On the two structural holdouts, RL changed mean reward by +0.01325 across three seeds. The 95% interval resampling worlds and seeds was [−0.00825, +0.03314]. Two pairs improved and one declined. In the positive copy-sensor fixture all six models declined the second purchase, yet all changed their forecast when explicitly shown the duplicate. The exact posterior is 0.800 after either history.
+**Release status:** private release candidate. Code, documentation and the scripted fixture are included here. The six internal model adapters remain in separate private Hugging Face repositories. Code is Apache-2.0; documentation, figures and disclosed data are CC-BY-4.0. This is a source-and-report release scope, with weights and sealed artifacts excluded. See [release readiness](docs/release-readiness.md) and [licensing and provenance](docs/licensing.md).
 
-The [research report](docs/research-report.md) gives the paired results and limitations. The [model directory](docs/model-directory.md) links to the six private Hugging Face weight repositories. The [run instructions](docs/experiment-run.md) describe hosted inference and offline replay.
+## What the experiment found
 
-Run the fixture with Python 3.11+ and pytest from the repository root. The example commands use only the Python standard library.
+- Six adapters and a shared base were evaluated on 23,408 held-out episodes. RL minus supervised training on structural holdouts was +0.01325 mean net reward across three seeds, with a 95% world-and-seed interval of [-0.00825, +0.03314]. Two pairs improved and one declined. The interval includes zero.
+- The prior-only baseline outperformed every trained adapter on OOD net reward. The experiment does not establish an RL improvement across training seeds or real-world forecasting performance.
+- In one positive copy-sensor diagnostic, all six adapters stopped after the first reading, yet all changed their probability when the copy was forced into the history. This is a fixed diagnostic, not a broad benchmark of correlated-evidence reasoning.
+
+The [research report](docs/research-report.md) contains results and limitations. The [model card](docs/model-card.md), [dataset card](docs/dataset-card.md), and [model directory](docs/model-directory.md) describe training, provenance and access. Aggregate [scorecard data](docs/results/scorecard.json) accompany the figures. Full episode replay requires private artifacts.
+
+## Run the offline fixture
+
+Python 3.11+ is sufficient for the simulator. From the repository root:
 
 ```sh
-python -m pytest -q tests/test_golden_episode.py
-PYTHONPATH=src python3 -m laplace_oracle.example public
-PYTHONPATH=src python3 -m laplace_oracle.example scoring
+python3 -m venv .venv
+.venv/bin/python -m pip install pytest==9.2.0
+.venv/bin/python -m pytest -q tests/test_golden_episode.py
+PYTHONPATH=src .venv/bin/python -m laplace_oracle.example public
+PYTHONPATH=src .venv/bin/python -m laplace_oracle.example scoring
+.venv/bin/python scripts/check-release.py
 ```
 
-The checked-in [public transcript](examples/public.json) buys both sources to expose the duplicate. The [private scoring record](examples/scoring.json) contains the seed, potential readings, exact posteriors, byte-token receipts and realized reward.
+No credentials or model downloads are needed. The [public transcript](examples/public.json) is a scripted two-purchase example, not a sampled model response. The separate [scorer record](examples/scoring.json) intentionally reveals the fixture seed, hidden readings and labels for verification. Never send scorer fields to a policy.
 
-| To do this | Read |
+For the full offline suite and pinned tokenizer checks, use the [reproduction guide](docs/reproducibility.md). The [experiment runbook](docs/experiment-run.md) describes the historical hosted study, including interruptions and private archive requirements. Hosted sampling, training and storage require separate operator authorization.
+
+## Documentation
+
+| Topic | Guide |
 | --- | --- |
-| Start a fresh Codex session | [Agent instructions](AGENTS.md) and [milestones](docs/milestones.md) |
-| Understand the hypothesis, objective and accounting | [Research specification](docs/research-spec.md) |
-| Build the first executable episode | [Environment contract](docs/environment-spec.md) |
-| Generate worlds, split families and replay data | [Synthetic data specification](docs/synthetic-data.md) |
-| Construct demonstrations and train a policy | [Training plan](docs/training-plan.md) |
-| Compare policies and audit stopping | [Evaluation protocol](docs/evaluation-plan.md) |
-| Check hosted model access and artifact portability | [Tinker setup](docs/tinker-setup.md) |
-| Document a dataset, model or potential Genesis handoff | [Artifact cards and release conditions](docs/cards-and-release.md) |
+| Scientific question and objective | [Research specification](docs/research-spec.md) |
+| Observation, action and scoring contracts | [Environment contract](docs/environment-spec.md) |
+| Generator, partitions and leakage boundaries | [Synthetic data specification](docs/synthetic-data.md) |
+| Training and evaluation design | [Training plan](docs/training-plan.md), [evaluation protocol](docs/evaluation-plan.md) |
+| Provider setup and portability limits | [Tinker setup](docs/tinker-setup.md) |
+| Contributions and security reports | [Contributing](CONTRIBUTING.md), [security](SECURITY.md) |
 
-Genesis could later consume the versioned observation, action and replay records. Its integration is outside this study.
+The specification documents retain proposed extensions and historical milestones. Their presence does not establish implementation or validation. Genesis integration is outside this study.

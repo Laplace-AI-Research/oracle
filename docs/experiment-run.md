@@ -1,4 +1,6 @@
-# Private Oracle experiment v1
+# Historical Oracle experiment v1
+
+This runbook describes the original private study. Start with [reproducibility](reproducibility.md) for commands that work from this source checkout. Private archives, hosted handles and account permissions are not included. Dates, prices and quota observations below are historical.
 
 The run starts from Git revision `b881202ac49788cb729720b33f66cb2ef1b72b4e` plus the local working tree. The study asks whether an RL update improves budgeted binary forecasts after supervised training. All policy inputs consist of a public probability law, remaining limits and the purchased history. The sealed IID and structural OOD instances have separate private seed banks. The study files live under the ignored `artifacts/experiment-v1/` directory.
 
@@ -67,7 +69,7 @@ With the cap enabled, the storage check combines current listed checkpoints with
 
 ## Offline evaluation replay from the final private archive
 
-Restore the supplied archive contents under `artifacts/experiment-v1/` in the matching source checkout. The source ZIP and file hashes are under `archive/`. Use the pinned environment in `python-lock.txt` and the saved tokenizer. From the checkout, these commands reconstruct each terminal ledger from the original public prompt and sampled IDs, then recompute the family-balanced scorecard and intervals.
+If authorized access to the private archive is available, restore its contents under `artifacts/experiment-v1/` in the matching source checkout. The source ZIP and file hashes are under `archive/`. Use the pinned environment in `python-lock.txt` and the saved tokenizer. From the checkout, these commands reconstruct each terminal ledger from the original public prompt and sampled IDs, then recompute the family-balanced scorecard and intervals.
 
 ```sh
 export PYTHONPATH=src

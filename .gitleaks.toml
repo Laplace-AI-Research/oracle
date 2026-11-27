@@ -1,0 +1,14 @@
+title = "Oracle secret scanning"
+[extend]
+useDefault = true
+
+# Public asset SHA-256 values, verified against fresh pinned-revision downloads.
+[[allowlists]]
+description = "Exact public pinned Inkling tokenizer asset digests only"
+regexTarget = "secret"
+regexes = [
+    '''^7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6$''',
+    '''^53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc$''',
+    '''^bf09342d285139fd37ce10c70878af1d52cb390e9901e10248654293a80ee636$''',
+    '''^c16f44b3594563d82743ddb0417a2be1bfe3e2000dfad2da4b8f32554593e1a0$''',
+]

@@ -1,6 +1,6 @@
 # Artifact cards and release conditions
 
-Fill these records from immutable run artifacts as they become available. The baseline contains proposed specifications only. Distinguish measured values, derived values, unknowns and design choices explicitly.
+Fill these records from immutable run artifacts as they become available. The tables below are card templates. The completed candidate cards are [model-card.md](model-card.md) and [dataset-card.md](dataset-card.md); the selected distribution scope is in [release-readiness.md](release-readiness.md). Distinguish measured values, derived values, unknowns and design choices explicitly.
 
 ## Dataset card
 

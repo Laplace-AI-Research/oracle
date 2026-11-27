@@ -1,6 +1,6 @@
 # Oracle models
 
-These six rank-16 LoRA adapters use the Thinking Machines Inkling 2 Mini base model. Each private Hugging Face revision contains the original adapter configuration and weights. Standalone inference parity remains unverified.
+These six rank-16 LoRA adapters use the Thinking Machines Inkling 2 Mini base model. Each private Hugging Face revision contains the original adapter configuration and weights. These links require authorized access and are not public downloads. The revisions reflect migration receipts from the original study; this audit does not freshly download the private HF weights. Standalone inference parity remains unverified. See the [model card](model-card.md) and [licensing status](licensing.md).
 
 | Model | Training | Verified weights |
 | --- | --- | --- |

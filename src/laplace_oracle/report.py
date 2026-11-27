@@ -177,7 +177,7 @@ def produce():
         f"The private source archive has SHA-256 `{snap['sha256']}`. "
         "The source, registry, preparation command and pinned dependency list are in that archive. "
         "Exact regeneration requires the private root bank. Template similarity to base-model "
-        "pretraining is unknown. The artifact is private and has no selected distribution license.",
+        "pretraining is unknown. The full dataset remains private and is excluded from the source-and-report release. Included aggregate data use CC-BY-4.0; see docs/licensing.md.",
     ]
     markdown(folder / "dataset-card.md", lines)
     lines = [
@@ -207,7 +207,7 @@ def produce():
         "and external export. Numerical parity with a standalone local base-model runtime is unverified.",
         "",
         "The base model card identifies Apache-2.0 and the provider's model use policy. "
-        "Laplace adapter distribution terms are undecided. Intended use is synthetic forecasting research. "
+        "Adapters remain private and excluded from the source-and-report release; any public model distribution is a separate owner-authorized decision with applicable terms and notices. Intended use is synthetic forecasting research. "
         "These measurements concern the tested families and budgets.",
     ]
     lines.extend(
