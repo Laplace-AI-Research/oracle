@@ -1,0 +1,10 @@
+@font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Inter"; src: url("../assets/fonts/Inter-SemiBold.ttf") format("truetype"); font-weight: 600; }
+@font-face { font-family: "Newsreader"; src: url("../assets/fonts/Newsreader-Medium.ttf") format("truetype"); font-weight: 500; }
+@font-face { font-family: "Geist Mono"; src: url("../assets/fonts/GeistMono-Regular.ttf") format("truetype"); }
+body { font-family: "Inter", sans-serif; color: #23262D; line-height: 1.5; }
+h1, h2, h1.title { font-family: "Newsreader", serif; font-weight: 500; }
+code, pre { font-family: "Geist Mono", monospace; }
+a { color: #02338A; }
+table { font-variant-numeric: tabular-nums; }
+figcaption, caption { color: #5F646D; }

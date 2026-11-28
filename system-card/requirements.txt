@@ -1,0 +1,7 @@
+# Figure and verification environment (Python 3.12). Quarto 1.7.32 (bundled Typst 0.13.0) and poppler-utils 22.02 are system tools.
+matplotlib==3.9.4
+fonttools==4.55.3
+brotli==1.1.0
+cairosvg==2.7.1
+pypdf==5.1.0
+numpy==2.5.5

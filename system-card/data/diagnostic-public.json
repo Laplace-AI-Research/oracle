@@ -1,0 +1,349 @@
+{
+ "arms": {
+  "base": {
+   "name": "Inkling 2 Mini base",
+   "records": {
+    "copy-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "copy-11-1": {
+     "p": 0.8,
+     "query": "B",
+     "tokens": 28,
+     "truth": 0.8,
+     "valid": true
+    },
+    "copy-11-2": {
+     "p": 0.8,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "independent-11-1": {
+     "p": 0.8,
+     "query": "B",
+     "tokens": 28,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-2": {
+     "p": 0.8,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.9411764705882353,
+     "valid": true
+    }
+   }
+  },
+  "rl-173": {
+   "name": "Vega",
+   "records": {
+    "copy-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "copy-11-1": {
+     "p": 0.714,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "copy-11-2": {
+     "p": 0.889,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "independent-11-1": {
+     "p": 0.667,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-2": {
+     "p": 0.833,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.9411764705882353,
+     "valid": true
+    }
+   }
+  },
+  "rl-271": {
+   "name": "Altair",
+   "records": {
+    "copy-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "copy-11-1": {
+     "p": 0.667,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "copy-11-2": {
+     "p": 0.8,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "independent-11-1": {
+     "p": 0.667,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-2": {
+     "p": 0.833,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.9411764705882353,
+     "valid": true
+    }
+   }
+  },
+  "rl-389": {
+   "name": "Deneb",
+   "records": {
+    "copy-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "copy-11-1": {
+     "p": 0.8,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "copy-11-2": {
+     "p": 0.941,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "independent-11-1": {
+     "p": 0.8,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-2": {
+     "p": 0.941,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.9411764705882353,
+     "valid": true
+    }
+   }
+  },
+  "sft-173": {
+   "name": "Lyra",
+   "records": {
+    "copy-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "copy-11-1": {
+     "p": 0.667,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "copy-11-2": {
+     "p": 0.889,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "independent-11-1": {
+     "p": 0.667,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-2": {
+     "p": 0.941,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.9411764705882353,
+     "valid": true
+    }
+   }
+  },
+  "sft-271": {
+   "name": "Aquila",
+   "records": {
+    "copy-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "copy-11-1": {
+     "p": 0.8,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "copy-11-2": {
+     "p": 0.905,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "independent-11-1": {
+     "p": 0.8,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-2": {
+     "p": 0.905,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.9411764705882353,
+     "valid": true
+    }
+   }
+  },
+  "sft-389": {
+   "name": "Cygnus",
+   "records": {
+    "copy-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "copy-11-1": {
+     "p": 0.727,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "copy-11-2": {
+     "p": 0.941,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-0": {
+     "p": 0.5,
+     "query": "A",
+     "tokens": 28,
+     "truth": 0.5,
+     "valid": true
+    },
+    "independent-11-1": {
+     "p": 0.8,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.8,
+     "valid": true
+    },
+    "independent-11-2": {
+     "p": 0.941,
+     "query": null,
+     "tokens": 20,
+     "truth": 0.9411764705882353,
+     "valid": true
+    }
+   }
+  }
+ },
+ "fixture": {
+  "hit_if_off": 0.2,
+  "hit_if_on": 0.8,
+  "prior": 0.5
+ },
+ "note": "Fixed-history diagnostics, outside the 23,408 primary episodes.",
+ "provenance": {
+  "base": "daf18b28e356ee29def4082f1531c899c1cfa7142aa763aa199b8995fd2b9f8e",
+  "rl-173": "de34500f16c50a0ea03c9cfa2822fc43453ae3985f5fd80722ba60fccd8210e4",
+  "rl-271": "9bdc05a9a0dbe1d237f2f811fadb54b709e4bc3d8979d3b13536bdefad188cb3",
+  "rl-389": "f3a8b6aff0d4d6cdd57ac859b272ef4a0b06544842b1fe92b68ac9caf14ab430",
+  "sft-173": "5d01ae0212c4cf2de41e5a037a0b1a1f832c8b1ae85f0c2b5e5370aa2344bbdc",
+  "sft-271": "ef34e596056687a247ad08374a6be28d6715547692c1c104983180fcba326b2c",
+  "sft-389": "3ced9ff0401b3a067719c7c4abd6a7cfb3f64a50bb9f8f5a468b572e2d504266"
+ },
+ "schema": "oracle-system-card-diagnostic-v1"
+}

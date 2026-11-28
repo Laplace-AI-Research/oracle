@@ -4,7 +4,7 @@ Can a forecaster learn when another observation is worth buying? Oracle studies 
 
 A positive 80%-accurate sensor moves a 50% prior to 80%. A second display wired to the same sensor adds no information. Oracle measures both the cost of buying that copy and errors in updating on it.
 
-**Release status:** private release candidate. Code, documentation and the scripted fixture are included here. The six internal model adapters remain in separate private Hugging Face repositories. Code is Apache-2.0; documentation, figures and disclosed data are CC-BY-4.0. This is a source-and-report release scope, with weights and sealed artifacts excluded. See [release readiness](docs/release-readiness.md) and [licensing and provenance](docs/licensing.md).
+**Release status:** public release. This repository and the six model adapters, in separate Hugging Face repositories listed in the [model directory](docs/model-directory.md), are public. Code and adapters are Apache-2.0 for Laplace's rights; documentation, figures and disclosed data are CC-BY-4.0; the base model stays under its own terms and use policy. Sealed artifacts, raw traces and account records are excluded. See the [System Card](https://laplaceresearch.org/oracle/system-card/), [release readiness](docs/release-readiness.md) and [licensing and provenance](docs/licensing.md).
 
 ## What the experiment found
 

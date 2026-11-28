@@ -58,11 +58,12 @@ def main() -> None:
         raise ValueError('Aggregate scorecard checksum changed')
     policy = json.loads((ROOT / 'docs' / 'release-policy.json').read_text())
     expected = {
-        'status': 'private-candidate', 'release_kind': 'source-and-report',
+        'status': 'public-release', 'release_kind': 'source-report-and-adapters',
         'code_license': 'Apache-2.0', 'documentation_license': 'CC-BY-4.0',
-        'included_data_license': 'CC-BY-4.0', 'model_weights': 'excluded',
+        'included_data_license': 'CC-BY-4.0',
+        'model_weights': "six Hugging Face repositories at pinned revisions; Apache-2.0 for Laplace's rights; base model terms apply",
         'sealed_instances': 'excluded', 'raw_model_traces': 'excluded',
-        'publication': 'requires explicit owner authorization',
+        'publication': 'public at launch: this repository, the six model repositories, the website release and the System Card',
     }
     if any(policy.get(key) != value for key, value in expected.items()):
         raise ValueError('Release policy changed; review distribution scope explicitly')

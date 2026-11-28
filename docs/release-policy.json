@@ -1,7 +1,7 @@
 {
   "schema": "oracle-release-policy-v1",
-  "status": "private-candidate",
-  "release_kind": "source-and-report",
+  "status": "public-release",
+  "release_kind": "source-report-and-adapters",
   "code_license": "Apache-2.0",
   "documentation_license": "CC-BY-4.0",
   "included_data_license": "CC-BY-4.0",
@@ -9,7 +9,7 @@
     "examples/*.json",
     "docs/results/*.json"
   ],
-  "model_weights": "excluded",
+  "model_weights": "six Hugging Face repositories at pinned revisions; Apache-2.0 for Laplace's rights; base model terms apply",
   "tokenizer_assets": "excluded",
   "sealed_instances": "excluded",
   "raw_model_traces": "excluded",
@@ -17,6 +17,6 @@
   "playground": "separate website workstream owned by Devin",
   "standalone_adapter_inference": "not established; no release claim",
   "public_result_reproduction": "fixture and aggregates only; full recorded replay requires private artifacts",
-  "publication": "requires explicit owner authorization",
+  "publication": "public at launch: this repository, the six model repositories, the website release and the System Card",
   "tag": "not created"
 }

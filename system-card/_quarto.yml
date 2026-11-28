@@ -1,0 +1,27 @@
+project:
+  type: default
+  output-dir: ../output/system-card
+
+format:
+  typst:
+    template-partials:
+      - template/typst-template.typ
+      - template/typst-show.typ
+    font-paths:
+      - assets/fonts
+    papersize: us-letter
+    section-numbering: "1.1"
+    keep-typ: true
+    fig-format: svg
+    output-file: laplace-oracle-system-card-v1.0.pdf
+  html:
+    output-file: laplace-oracle-system-card-v1.0.html
+    format-links: false
+    embed-resources: true
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    html-math-method: mathml
+    lang: en
+    css: template/html.css
+    fig-format: svg

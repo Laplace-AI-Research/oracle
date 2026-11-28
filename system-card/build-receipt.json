@@ -1,0 +1,154 @@
+{
+  "document": "Laplace Oracle System Card",
+  "version": "1.0",
+  "status": "final v1.0, staged; publication date set at launch",
+  "publication_date": null,
+  "generated_utc": "2026-11-28T02:43:46Z",
+  "source_revision": "d95df2495ca3c0e1eda946e01f2bae59cf747fd3",
+  "source_tree_state": "system-card/ not yet committed",
+  "tools": {
+    "quarto": {
+      "version": "1.7.32",
+      "executable": "<quarto install>/bin/quarto",
+      "sha256": "d525b02f8feb330fdb8e98a6df80309db93311a9c29b67cb82f24bbf4f0e0109"
+    },
+    "typst": {
+      "version_via_quarto": "typst 0.13.0 (8dce676d)",
+      "version_direct": "typst 0.13.0 (8dce676d)",
+      "executable": "<quarto install>/bin/tools/x86_64/typst",
+      "sha256": "a257b5f0c7b753013eb073378e54299e54d85b37b2860ffb50efed1c761905e7",
+      "bundled_with_quarto": true,
+      "override_env_QUARTO_TYPST": null
+    },
+    "python": {
+      "executable": "<venv>/bin/python",
+      "version": "3.12.16",
+      "packages_installed": {
+        "matplotlib": "3.9.4",
+        "fonttools": "4.55.3",
+        "brotli": "1.1.0",
+        "cairosvg": "2.7.1",
+        "pypdf": "5.1.0",
+        "numpy": "2.5.5"
+      },
+      "packages_match_requirements": true
+    },
+    "pdftotext": "pdftotext version 22.02.0",
+    "pandoc": "pandoc 3.6.3"
+  },
+  "inputs": {
+    "_quarto.yml": "c2bcc18aca49382aa555014d25f07179bfb4d5808832c1edec3535c6ad6bb45c",
+    "assets/brand/laplace-lockup-black.svg": "874897115a8b42f3d1a9d08b12f4874de12513ba5f90a74db27cdf7f84fc2bd4",
+    "assets/brand/laplace-lockup-color.svg": "2e4516616ac1f0825e7e395fcd174a0b1b98f005332e7cabf1a7dab9a5703be7",
+    "assets/brand/laplace-mark-navy.svg": "3e097b2b53cf40571cd14b4736caed4af87e6862f44ec63d92ba49095ab7ec34",
+    "assets/fonts/GeistMono-Regular.ttf": "6df4e05ffa0b47fded66ffd659b0eaa1e7c875102dfbe9f850d1870592a5addb",
+    "assets/fonts/Inter-Regular.ttf": "147efcf6029619acdc15d6070ab8be8c82d0e1214cf6b8953ca70dd7a65a9381",
+    "assets/fonts/Inter-SemiBold.ttf": "14d16b2c1957e6dce7f24038475e3f7674c0b404372b345468b97e8855096771",
+    "assets/fonts/Newsreader-Italic.ttf": "4a17a5d4f5709e74a1701b390efee978d2658dc28a185f9daf8ef8b182876d0e",
+    "assets/fonts/Newsreader-Medium.ttf": "1e90f5ba23b9403878fe4d8a23aa32a81873f3f858025f2337d8762f35e96921",
+    "assets/fonts/Newsreader-Regular.ttf": "8af2b0e65c0ca5f6123587eefb3e81792e00549d34c7159dcbc88d04d501227c",
+    "assets/fonts/OFL-Geist-Mono.txt": "cc815ed4fc045f0e991abb10395b7932bd028c6a067deb13316d6002105074e6",
+    "assets/fonts/OFL-Inter.txt": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+    "assets/fonts/OFL-Newsreader.txt": "26028ec4e13b650065fa525a09532176f8a668b76ff849ea01c564a7480f91e7",
+    "data/diagnostic-public.json": "1ac117b89aa9eda69b931e03c896525ae4581f903c5809176a3e9a185bac15bc",
+    "data/results-public.json": "c275c39ef8d6df41cd9e5a2c133a7c03a3db59e29057d7cab1ecb5a2a2c2b9c9",
+    "oracle-system-card.qmd": "5737cf2185aa4a77b4fa19d93d5607a42d769e0e7132d46c7933d3912bc12a6c",
+    "references.bib": "7213763df58d2e163eaaa9b3805124126e05fcf705e430d8586b86b32648491c",
+    "template/html.css": "c0bd135bdb2187c7c055eb9fffef670c93908b84b01cbe9c09a04b50d1878d2c",
+    "template/typst-show.typ": "06350dba91e7b39fde317740ae11f433ead1f509bd81dc1366d167412d76b333",
+    "template/typst-template.typ": "01a44001d381ac68bd39155d7dc8d2bb8e2903e957b74b80a5cbe94a05f086a0",
+    "tools/build.sh": "c51f80cb5e79b4be0f18d97339944ae9e33e9158560923df09c79f05bf002e70",
+    "tools/build_figures.py": "f665a014161638dfa217c63a08fb123e88ecd01176ad66d62cecb4fca32d84e4",
+    "tools/build_tables.py": "a292dea00ff6f424bbf6ece69e592712ec2f37cc02ecabd5545f2507fdecddbe",
+    "tools/check_provenance.py": "46e4c22d35c7626083c48ab1f7eec910fb820e7651682f6d521b4746896ae1e5",
+    "tools/html_a11y.py": "edbe816b0b0f0f8e23acf400aedd79b93559b8dd9b99404276c74b626ef0dc9a",
+    "tools/make_snapshot.py": "801cbe27c0a3814880411945b3c281f3b1b4f6dc4eb44c40ee7f58e1045de0dc",
+    "tools/receipt.py": "43b52cee22fd2a02f45c111068b94f0c62ac7883faacb3b7bafb3de492c1532b",
+    "tools/validate_inputs.py": "652e872d6feeb1aeb25f89bcb741ece8f0e79702bb28c73668650c207713ba02",
+    "tools/verify.sh": "71bb0ca7158bcd4bdc9fc46b208ffa1c3b381fff6fc817a6bef5b9b5b7647381",
+    "tools/verify_claims.py": "69ae1437e8b10c8ebe92c4183e881eb58d4e4f1fbf56ff25253f9a42030f2a94"
+  },
+  "steps": [
+    {
+      "command": "tools/build.sh",
+      "exit_code": 0,
+      "tail": [
+        "    - references.bib",
+        "  crossref:",
+        "    fig-prefix: Figure",
+        "    tbl-prefix: Table",
+        "  ",
+        "Output created: ../output/system-card/laplace-oracle-system-card-v1.0.html"
+      ]
+    },
+    {
+      "command": "tools/verify.sh",
+      "exit_code": 0,
+      "tail": [
+        "disclosure scan clean",
+        "== pages: every page rendered at 100 dpi for visual inspection",
+        "19",
+        "== hash",
+        "25b58e68df11d3b08cdb74cf9021825ab849c4cfde56a829c53d79b246fa6028  <repo>/system-card/../output/system-card/laplace-oracle-system-card-v1.0.pdf",
+        "3bd22aa54ff4406eed44f7360451101ff81d3cf994af0d36cfa5a7ed5ec34a69  <repo>/system-card/../output/system-card/laplace-oracle-system-card-v1.0.html"
+      ]
+    }
+  ],
+  "pages": 19,
+  "pdf_sha256": "25b58e68df11d3b08cdb74cf9021825ab849c4cfde56a829c53d79b246fa6028",
+  "pdf_bytes": 469495,
+  "html_sha256": "3bd22aa54ff4406eed44f7360451101ff81d3cf994af0d36cfa5a7ed5ec34a69",
+  "checks": {
+    "numeric_inputs": "validate_inputs.py: denominators (384 IID + 452 OOD worlds, 23,408 episodes), bounds, interval nesting, token and credit accounting",
+    "provenance": "check_provenance.py (when PRIVATE_DIR is set): snapshot re-derived byte-identical from 12 private source files; digests kept outside the package",
+    "tables": "every generated table cell equals an independent re-derivation from the snapshot by key, and each row's label and values appear in order on one line of the PDF",
+    "figures": "every plotted value recorded by build_figures.py equals the snapshot value for that arm and metric; drawn labels are formatted from those values",
+    "prose": "each registered number appears inside one sentence that also names its arm, metric or panel; this does not parse sentence meaning",
+    "rounding": "no alternative whole-percent rounding of a duplicate-diagnostic forecast appears",
+    "negative_tests": "swapping two table cells, two PDF row values, or one prose value each makes verify_claims.py fail",
+    "fonts": "all fonts embedded and subset",
+    "metadata": "title, author, keywords; no date",
+    "links": "every PDF URI annotation parsed from the file: https scheme, allowed host, no backslash or %5C escape; the site link is required on every page and the licence, repository, reference and six model links must be present",
+    "relations": "22 qualitative sentences (orderings, all/only/exception claims, optimal-action calculation) recomputed from the snapshot and required verbatim in the PDF text",
+    "html": "semantic HTML companion from the same source: alt text on every image, scope on every header cell, a row header starting every body row, no external requests. These are structural checks only",
+    "disclosure": "regex scan of PDF text, data and register",
+    "page_images": "review/pages at 100 dpi; every page inspected"
+  },
+  "optimizer_accounting": {
+    "original_batch_optimizer_steps": {
+      "rl-173": 40,
+      "rl-271": 32,
+      "rl-389": 40,
+      "total": 112
+    },
+    "superseded_original_batches": {
+      "rl-173": 8,
+      "rl-389": 8
+    },
+    "recovery_replay_optimizer_executions": {
+      "rl-173": 1,
+      "rl-389": 1,
+      "total": 2
+    },
+    "rejected_replay_batches_before_optimizer_step": {
+      "rl-173": "update 25",
+      "rl-389": "update 1"
+    },
+    "applied_optimizer_executions_total": 114,
+    "final_lineage_batches": {
+      "rl-173": 32,
+      "rl-271": 32,
+      "rl-389": 32,
+      "total": 96
+    }
+  },
+  "unverified": [
+    "Unregistered numbers in prose are not individually checked; the register lists every checked value",
+    "Sentence-level context checks show co-occurrence, not that the sentence states the relation correctly"
+  ],
+  "skipped": [
+    "PDF/UA or tagged-PDF validation: Typst 0.13 output is untagged (Tagged: no); conformance not claimed. The semantic HTML companion passes the structural checks listed above; screen-reader, keyboard, colour-contrast and WCAG conformance testing were not done, and no accessibility conformance is claimed",
+    "External link reachability: offline build; GitHub and Hugging Face destinations private until release",
+    "Print proof on physical paper"
+  ]
+}

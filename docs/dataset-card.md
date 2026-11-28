@@ -1,6 +1,6 @@
 # Oracle dataset card
 
-Oracle v1 is a private synthetic benchmark for budgeted binary forecasts. Worlds are generated locally by `benchmark.py` and `panels.py`; exact rational reference targets come from `reference.py`. No scraped corpus or external outcome dataset supplies these labels.
+Oracle v1 is a synthetic benchmark for budgeted binary forecasts. Worlds are generated locally by `benchmark.py` and `panels.py`; exact rational reference targets come from `reference.py`. No scraped corpus or external outcome dataset supplies these labels.
 
 | Partition | Generated worlds | Families | Evaluated worlds |
 | --- | ---: | --- | ---: |
@@ -11,6 +11,8 @@ Oracle v1 is a private synthetic benchmark for budgeted binary forecasts. Worlds
 | Structural OOD | 512 | 256 each: switch, XOR | 452, 226 per family |
 
 The frozen evaluation uses four budgets (0, 2, 4, 8), seven model arms and common worlds across arms: 10,752 IID and 12,656 OOD episodes. The 3,315 supervised turns contain 76,476 target tokens. Counts above come from the local experiment manifest and freeze, checked during staging.
+
+The supervised turns come from 2,000 training episodes: 1,272 purchase targets and 2,043 stop targets. Every turn is supervised with the exact teacher's action for the public history shown. In 20% of episodes with an available source, the builder (`demonstrations.py`) then executes an off-teacher first purchase, a source chosen uniformly at random, instead of the teacher's action at reset. The reset target stays the teacher's action, and later turns are built from the public history that the executed purchase produces. In 43 such episodes the reset target was a stop that was not executed, so those episodes carry two stop targets; 327 turns follow an off-teacher purchase. The [training plan](training-plan.md) describes prefixes from a random legal policy more broadly; the executed builder uses this single random first purchase.
 
 The generator varies priors, conditional tables, fidelity, prices, labels and ordering. Separate private root banks define each partition. The panel builder rejects duplicate instance IDs and parameterized laws and checks structural OOD topology separation. Public observations contain the probability law, limits and purchased history. Seeds, hidden state, future readings, reference posteriors and realized labels stay with the scorer. The checked-in fixture scorer record is intentionally disclosed for this toy example only.
 

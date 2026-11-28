@@ -2,7 +2,7 @@
 
 ## Identity and access
 
-Six internal rank-16 LoRA adapters were trained through `thinkingmachines/Inkling-2-Mini:peft:65536:free`. The provider did not expose an immutable serving-weight revision. The public tokenizer/chat template revision is `c9d028302cd0f035fdf8e7e91f089a4ce94d2195`; this does not attest serving-weight identity. Names and pinned private weight revisions are in the [model directory](model-directory.md). No weights are included in this code repository.
+Six rank-16 LoRA adapters were trained through `thinkingmachines/Inkling-2-Mini:peft:65536:free`. The provider did not expose an immutable serving-weight revision. The public tokenizer/chat template revision is `c9d028302cd0f035fdf8e7e91f089a4ce94d2195`; this does not attest serving-weight identity. Names and pinned weight revisions are in the [model directory](model-directory.md). No weights are included in this code repository.
 
 | Supervised model | RL descendant | Seed | Selected SFT quarter |
 | --- | --- | ---: | ---: |
@@ -26,4 +26,4 @@ Intended use is controlled synthetic evidence-acquisition research. Three seeds,
 
 Local export checksums and hosted optimizer restore were verified in the original study. This staging audit replays recorded outputs; it does not rerun hosted inference or training. Downloaded base-plus-adapter numerical parity remains unverified. No tested standalone inference recipe is available, and the provider rejected external adapter reimport for the experiment account.
 
-The release decision is to retain adapters privately and exclude them from this source-and-report release. Public adapter distribution is a separate, unapproved operation requiring its applicable agreement, notices and adapter terms. The base card identifies Apache-2.0 and a model use policy; see [licensing and provenance](licensing.md). Private Hugging Face links do not imply public access or approved redistribution.
+The adapters are released at the pinned revisions from separate Hugging Face repositories under Apache-2.0 for Laplace's rights. The base card identifies Apache-2.0 and a model use policy, which recipients must follow; see [licensing and provenance](licensing.md). The [System Card](https://laplaceresearch.org/oracle/system-card/) documents evaluation, limitations and access.
