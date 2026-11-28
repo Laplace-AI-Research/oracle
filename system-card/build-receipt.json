@@ -3,8 +3,8 @@
   "version": "1.0",
   "status": "final v1.0, staged; publication date set at launch",
   "publication_date": null,
-  "generated_utc": "2026-11-28T02:50:24Z",
-  "source_revision": "bbae5bc58a3d13bc0d614b14345a8b526993b434",
+  "generated_utc": "2026-11-28T02:54:19Z",
+  "source_revision": "596bd5e598226bd6384d391b2351b93b9f993f93",
   "source_tree_state": "system-card/ not yet committed",
   "tools": {
     "quarto": {
@@ -52,7 +52,7 @@
     "assets/fonts/OFL-Newsreader.txt": "26028ec4e13b650065fa525a09532176f8a668b76ff849ea01c564a7480f91e7",
     "data/diagnostic-public.json": "1ac117b89aa9eda69b931e03c896525ae4581f903c5809176a3e9a185bac15bc",
     "data/results-public.json": "c275c39ef8d6df41cd9e5a2c133a7c03a3db59e29057d7cab1ecb5a2a2c2b9c9",
-    "oracle-system-card.qmd": "ebe049441cf45b3437b844b57167d44e0d8bfe4fb0125b7de439646cd892fc8d",
+    "oracle-system-card.qmd": "12ba58c3fa6ede54f2ff8bb9b9fdd1ff90931b478b27dfae49a71e396f275f0d",
     "references.bib": "7213763df58d2e163eaaa9b3805124126e05fcf705e430d8586b86b32648491c",
     "template/html.css": "c0bd135bdb2187c7c055eb9fffef670c93908b84b01cbe9c09a04b50d1878d2c",
     "template/typst-show.typ": "06350dba91e7b39fde317740ae11f433ead1f509bd81dc1366d167412d76b333",
@@ -89,15 +89,15 @@
         "== pages: every page rendered at 100 dpi for visual inspection",
         "19",
         "== hash",
-        "cf4755c618a041001b238d032515509a5c2b506b10555952ca249abd0385d19a  <repo>/system-card/../output/system-card/laplace-oracle-system-card-v1.0.pdf",
-        "9e2bb7b0fa312fb3569689ea56beb5db289e1e5d4d9c2db1872f7f27481981ef  <repo>/system-card/../output/system-card/laplace-oracle-system-card-v1.0.html"
+        "0f048ed0dbd7acb50c6f3f11ab0863f1a4fdb7c1439ce8aafc8b38ff0b1f4ba0  <repo>/system-card/../output/system-card/laplace-oracle-system-card-v1.0.pdf",
+        "a95c5bd32c8f1d8dbc6097d74bfe0d5891a1e0cae2e4b125b4047824aefa6072  <repo>/system-card/../output/system-card/laplace-oracle-system-card-v1.0.html"
       ]
     }
   ],
   "pages": 19,
-  "pdf_sha256": "cf4755c618a041001b238d032515509a5c2b506b10555952ca249abd0385d19a",
-  "pdf_bytes": 469493,
-  "html_sha256": "9e2bb7b0fa312fb3569689ea56beb5db289e1e5d4d9c2db1872f7f27481981ef",
+  "pdf_sha256": "0f048ed0dbd7acb50c6f3f11ab0863f1a4fdb7c1439ce8aafc8b38ff0b1f4ba0",
+  "pdf_bytes": 469496,
+  "html_sha256": "a95c5bd32c8f1d8dbc6097d74bfe0d5891a1e0cae2e4b125b4047824aefa6072",
   "checks": {
     "numeric_inputs": "validate_inputs.py: denominators (384 IID + 452 OOD worlds, 23,408 episodes), bounds, interval nesting, token and credit accounting",
     "provenance": "check_provenance.py (when PRIVATE_DIR is set): snapshot re-derived byte-identical from 12 private source files; digests kept outside the package",

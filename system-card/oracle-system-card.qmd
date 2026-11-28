@@ -459,12 +459,12 @@ Every table and figure value in this card is generated from a public-safe aggreg
 
 | Adapter | Trained from | Repository | Revision |
 | --- | --- | --- | --- |
-| Oracle-Lyra | Inkling 2 Mini, SFT seed 173 | [Laplace-AI-Research/Oracle-Lyra](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra) | [`d810e250b12a`](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra/tree/d810e250b12aad378d5604d213ea7416cdfa586d) |
-| Oracle-Vega | Lyra, RL seed 173 | [Laplace-AI-Research/Oracle-Vega](https://huggingface.co/Laplace-AI-Research/Oracle-Vega) | [`1d732b0daab9`](https://huggingface.co/Laplace-AI-Research/Oracle-Vega/tree/1d732b0daab97f2c47b2c33aed610e80bf03c9d3) |
-| Oracle-Aquila | Inkling 2 Mini, SFT seed 271 | [Laplace-AI-Research/Oracle-Aquila](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila) | [`538fd0ca4887`](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila/tree/538fd0ca48875323e12c922b1c734d3d0c751b73) |
-| Oracle-Altair | Aquila, RL seed 271 | [Laplace-AI-Research/Oracle-Altair](https://huggingface.co/Laplace-AI-Research/Oracle-Altair) | [`b6060435a305`](https://huggingface.co/Laplace-AI-Research/Oracle-Altair/tree/b6060435a305ece58f25e052f2bce0b3c2c4ee31) |
-| Oracle-Cygnus | Inkling 2 Mini, SFT seed 389 | [Laplace-AI-Research/Oracle-Cygnus](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus) | [`149d810dff4d`](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus/tree/149d810dff4d4b74d09bedc575bbf469e0fd9861) |
-| Oracle-Deneb | Cygnus, RL seed 389 | [Laplace-AI-Research/Oracle-Deneb](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb) | [`a3128e6cbb23`](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb/tree/a3128e6cbb2390672c9a5a65ccbe49f331025d6a) |
+| Oracle-Lyra | Inkling 2 Mini, SFT seed 173 | [Laplace-AI-Research/Oracle-Lyra](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra) | [`e9f52807b503`](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra/tree/e9f52807b503763c8857b4dd1cacff98310acecc) |
+| Oracle-Vega | Lyra, RL seed 173 | [Laplace-AI-Research/Oracle-Vega](https://huggingface.co/Laplace-AI-Research/Oracle-Vega) | [`9559d6c9417c`](https://huggingface.co/Laplace-AI-Research/Oracle-Vega/tree/9559d6c9417cde32acf07f9193387aa675290b01) |
+| Oracle-Aquila | Inkling 2 Mini, SFT seed 271 | [Laplace-AI-Research/Oracle-Aquila](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila) | [`51b07517110c`](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila/tree/51b07517110cf200eda468c69e22a0b978d1bfa6) |
+| Oracle-Altair | Aquila, RL seed 271 | [Laplace-AI-Research/Oracle-Altair](https://huggingface.co/Laplace-AI-Research/Oracle-Altair) | [`e23925e7d43f`](https://huggingface.co/Laplace-AI-Research/Oracle-Altair/tree/e23925e7d43fe1cc5bb5fc57ada7cc691e03e67a) |
+| Oracle-Cygnus | Inkling 2 Mini, SFT seed 389 | [Laplace-AI-Research/Oracle-Cygnus](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus) | [`8014c3da3e40`](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus/tree/8014c3da3e405c76223ae62ac7271020e06e2f5d) |
+| Oracle-Deneb | Cygnus, RL seed 389 | [Laplace-AI-Research/Oracle-Deneb](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb) | [`6a3dc2d07c2f`](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb/tree/6a3dc2d07c2ffcf10f0061b8363842f2adda8700) |
 
 : The six adapters and their Hugging Face repositories. All are Apache-2.0 rank-16 LoRA adapters for Inkling 2 Mini. Revisions are the pinned repository commits. {#tbl-models}
 
