@@ -4,11 +4,13 @@ These six rank-16 LoRA adapters use the Thinking Machines Inkling 2 Mini base mo
 
 | Model | Training | Verified weights |
 | --- | --- | --- |
-| Oracle Lyra | Supervised | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra/tree/12a2b526a7a4cce6b7bbff91bdac372447c74a4f) |
-| Oracle Vega | Reinforcement learning after supervised training | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Vega/tree/3605357f7b3ae71057b90c9dcb9de01f3e1dfff8) |
-| Oracle Aquila | Supervised | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila/tree/d6fdae57d0a918daa01c74d59ea369c1a64db73c) |
-| Oracle Altair | Reinforcement learning after supervised training | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Altair/tree/e20a082e3ae1fbdf79fb87a4ebb28e9326b0102a) |
-| Oracle Cygnus | Supervised | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus/tree/f6d26790a0b057566a8d4fc31198018ecc3160b8) |
-| Oracle Deneb | Reinforcement learning after supervised training | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb/tree/80c1363cb5d517dce19f3d277e988bafb22f2920) |
+| Oracle Lyra | Supervised | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra/tree/a790df5340b858ae0410aa84956d8bcceadb575d) |
+| Oracle Vega | Reinforcement learning after supervised training | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Vega/tree/1926f9b9a383e2eecf8c7970793cbafc964cd447) |
+| Oracle Aquila | Supervised | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila/tree/b587e1d51cb481aa8e9e5b8c5b39a0c62aa23bfb) |
+| Oracle Altair | Reinforcement learning after supervised training | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Altair/tree/17d2236631e57c069d5b06ed2e14d845e6ce639d) |
+| Oracle Cygnus | Supervised | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus/tree/2bb6b7d689f2d21a6779f656f00a23ef1b09ab39) |
+| Oracle Deneb | Reinforcement learning after supervised training | [Hugging Face revision](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb/tree/fa167f78776fac68cec6b12a26d06587ecfc1d0e) |
+
+The worlds and teacher turns used to train and evaluate these models are in [Oracle-Dataset](https://huggingface.co/datasets/Laplace-AI-Research/Oracle-Dataset/tree/8a453469751ccbfd6c38ebd396e72349d1e2eddf), CC-BY-4.0 for Laplace's rights. See the [dataset card](dataset-card.md).
 
 The saved tokenizer and chat template correspond to [base revision c9d0283](https://huggingface.co/thinkingmachines/Inkling-2-Mini/tree/c9d028302cd0f035fdf8e7e91f089a4ce94d2195).

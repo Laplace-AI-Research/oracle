@@ -20,7 +20,7 @@ Fetching uses public assets at one immutable revision and checks all four SHA-25
 
 ## Published results and private replay
 
-The aggregate scorecard in `docs/results/scorecard.json` permits inspection of the report and plots. It cannot reconstruct individual trajectories. Full original-result reproduction needs the original private root banks, sealed shards, evaluation freeze, token receipts and tokenizer, under ignored `artifacts/experiment-v1/`. The original source snapshot digest is recorded in `docs/results/provenance.json`. The public staging history starts separately at `849b016`; the historical research revision alone does not identify the complete executed working tree.
+The aggregate scorecard in `docs/results/scorecard.json` permits inspection of the report and plots. It cannot reconstruct individual trajectories. [Oracle-Dataset](https://huggingface.co/datasets/Laplace-AI-Research/Oracle-Dataset) publishes the exact panel files and teacher turns; each world record's seed root rebuilds its law, readings and label with `laplace_oracle.benchmark.network`. Full original-result reproduction also needs the evaluation freeze, recorded model outputs, token receipts and tokenizer, under ignored `artifacts/experiment-v1/`. The original source snapshot digest is recorded in `docs/results/provenance.json`. The public staging history starts separately at `849b016`; the historical research revision alone does not identify the complete executed working tree.
 
 In a separate copy of those private artifacts, using this source and the pinned study environment:
 

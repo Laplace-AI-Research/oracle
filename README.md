@@ -4,7 +4,7 @@ Can a forecaster learn when another observation is worth buying? Oracle studies 
 
 A positive 80%-accurate sensor moves a 50% prior to 80%. A second display wired to the same sensor adds no information. Oracle measures both the cost of buying that copy and errors in updating on it.
 
-**Release status:** public release. This repository and the six model adapters, in separate Hugging Face repositories listed in the [model directory](docs/model-directory.md), are public. Code and adapters are Apache-2.0 for Laplace's rights; documentation, figures and disclosed data are CC-BY-4.0; the base model stays under its own terms and use policy. Sealed artifacts, raw traces and account records are excluded. See the [System Card](https://laplaceresearch.org/oracle/system-card/), [release readiness](docs/release-readiness.md) and [licensing and provenance](docs/licensing.md).
+**Release status:** public release. This repository, the six model adapters and the [Oracle dataset](https://huggingface.co/datasets/Laplace-AI-Research/Oracle-Dataset), in separate Hugging Face repositories listed in the [model directory](docs/model-directory.md), are public. Code and adapters are Apache-2.0 for Laplace's rights; documentation, figures and disclosed data are CC-BY-4.0; the base model stays under its own terms and use policy. Private seed banks, raw model traces, hosted handles and account records are excluded. See the [System Card](https://laplaceresearch.org/oracle/system-card/), [release readiness](docs/release-readiness.md) and [licensing and provenance](docs/licensing.md).
 
 ## What the experiment found
 
@@ -12,7 +12,7 @@ A positive 80%-accurate sensor moves a 50% prior to 80%. A second display wired 
 - The prior-only baseline outperformed every trained adapter on OOD net reward. The experiment does not establish an RL improvement across training seeds or real-world forecasting performance.
 - In one positive copy-sensor diagnostic, all six adapters stopped after the first reading, yet all changed their probability when the copy was forced into the history. This is a fixed diagnostic, not a broad benchmark of correlated-evidence reasoning.
 
-The [research report](docs/research-report.md) contains results and limitations. The [model card](docs/model-card.md), [dataset card](docs/dataset-card.md), and [model directory](docs/model-directory.md) describe training, provenance and access. Aggregate [scorecard data](docs/results/scorecard.json) accompany the figures. Full episode replay requires private artifacts.
+The [research report](docs/research-report.md) contains results and limitations. The [model card](docs/model-card.md), [dataset card](docs/dataset-card.md), and [model directory](docs/model-directory.md) describe training, provenance and access. [Oracle-Dataset](https://huggingface.co/datasets/Laplace-AI-Research/Oracle-Dataset) holds all five world panels and the teacher turns. Aggregate [scorecard data](docs/results/scorecard.json) accompany the figures. Full episode replay requires private artifacts.
 
 ## Run the offline fixture
 

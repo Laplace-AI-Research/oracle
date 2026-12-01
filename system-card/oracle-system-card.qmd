@@ -50,7 +50,7 @@ Laplace Oracle is a family of six low-rank adapters for the Inkling 2 Mini base 
 
 **Intended use.** Research on budgeted evidence acquisition, calibrated binary forecasting and stopping in controlled synthetic environments; teaching and replication of the published fixture and aggregates. The adapters are not intended for forecasting real events or for decisions about people.
 
-**Release scope.** At release, the source code, research report, scorecard, model and dataset cards, offline fixture and the six adapters are public. Raw evaluation episodes, token traces, sealed manifests, private seed banks, hosted training handles and account records are not released (Section [-@sec-access]).
+**Release scope.** At release, the source code, research report, scorecard, model and dataset cards, offline fixture, the six adapters and the Oracle dataset (every world panel and the teacher turns) are public. Recorded model outputs, token traces, the evaluation freeze record, private seed banks, hosted training handles and account records are not released (Section [-@sec-access]).
 
 {{< pagebreak >}}
 
@@ -105,8 +105,9 @@ Model output is treated as untrusted data. The parser accepts exactly one JSON o
 | Six Oracle adapters | Public at release | Hugging Face, one repository each (Appendix C); Apache-2.0 |
 | Source code and offline fixture | Public at release | GitHub, `Laplace-AI-Research/oracle`; Apache-2.0 |
 | Report, scorecard, cards, figures | Public at release | Same repository; CC-BY-4.0 |
+| Oracle dataset: world panels, teacher turns | Public at release | Hugging Face, `Laplace-AI-Research/Oracle-Dataset`; CC-BY-4.0 |
 | Base model | Third party | Inkling 2 Mini under its provider's terms; not redistributed |
-| Raw episodes, traces, sealed manifests | Not released | Required only for full recorded replay |
+| Recorded episodes, traces, evaluation freeze record | Not released | Required only for full recorded replay |
 
 : Artifact status at release. {#tbl-status}
 
@@ -384,8 +385,9 @@ The release consists of the artifacts below.
 | Six adapters | Hugging Face, one repository per adapter (Appendix C) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0); base model under its own terms |
 | Simulator, scorer, baselines, analysis code | [github.com/Laplace-AI-Research/oracle](https://github.com/Laplace-AI-Research/oracle), candidate `d95df24` | Apache-2.0 |
 | Report, scorecard, cards, figures, offline fixture | Same repository | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
+| World panels, teacher turns, panel manifest | [Laplace-AI-Research/Oracle-Dataset](https://huggingface.co/datasets/Laplace-AI-Research/Oracle-Dataset), revision `8a453469751c` | [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Interactive fixture | [laplaceresearch.org/playground/oracle](https://laplaceresearch.org/playground/oracle/) | Website terms |
-| Raw episodes, token traces, sealed manifests, seed banks, hosted handles, account records | Not released | n/a |
+| Recorded episodes, token traces, evaluation freeze record, seed banks, hosted handles, account records | Not released | n/a |
 
 : Release contents, destinations and licences. Adapter repository revisions are listed in Appendix C. {#tbl-availability}
 
@@ -459,12 +461,12 @@ Every table and figure value in this card is generated from a public-safe aggreg
 
 | Adapter | Trained from | Repository | Revision |
 | --- | --- | --- | --- |
-| Oracle-Lyra | Inkling 2 Mini, SFT seed 173 | [Laplace-AI-Research/Oracle-Lyra](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra) | [`12a2b526a7a4`](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra/tree/12a2b526a7a4cce6b7bbff91bdac372447c74a4f) |
-| Oracle-Vega | Lyra, RL seed 173 | [Laplace-AI-Research/Oracle-Vega](https://huggingface.co/Laplace-AI-Research/Oracle-Vega) | [`3605357f7b3a`](https://huggingface.co/Laplace-AI-Research/Oracle-Vega/tree/3605357f7b3ae71057b90c9dcb9de01f3e1dfff8) |
-| Oracle-Aquila | Inkling 2 Mini, SFT seed 271 | [Laplace-AI-Research/Oracle-Aquila](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila) | [`d6fdae57d0a9`](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila/tree/d6fdae57d0a918daa01c74d59ea369c1a64db73c) |
-| Oracle-Altair | Aquila, RL seed 271 | [Laplace-AI-Research/Oracle-Altair](https://huggingface.co/Laplace-AI-Research/Oracle-Altair) | [`e20a082e3ae1`](https://huggingface.co/Laplace-AI-Research/Oracle-Altair/tree/e20a082e3ae1fbdf79fb87a4ebb28e9326b0102a) |
-| Oracle-Cygnus | Inkling 2 Mini, SFT seed 389 | [Laplace-AI-Research/Oracle-Cygnus](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus) | [`f6d26790a0b0`](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus/tree/f6d26790a0b057566a8d4fc31198018ecc3160b8) |
-| Oracle-Deneb | Cygnus, RL seed 389 | [Laplace-AI-Research/Oracle-Deneb](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb) | [`80c1363cb5d5`](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb/tree/80c1363cb5d517dce19f3d277e988bafb22f2920) |
+| Oracle-Lyra | Inkling 2 Mini, SFT seed 173 | [Laplace-AI-Research/Oracle-Lyra](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra) | [`a790df5340b8`](https://huggingface.co/Laplace-AI-Research/Oracle-Lyra/tree/a790df5340b858ae0410aa84956d8bcceadb575d) |
+| Oracle-Vega | Lyra, RL seed 173 | [Laplace-AI-Research/Oracle-Vega](https://huggingface.co/Laplace-AI-Research/Oracle-Vega) | [`1926f9b9a383`](https://huggingface.co/Laplace-AI-Research/Oracle-Vega/tree/1926f9b9a383e2eecf8c7970793cbafc964cd447) |
+| Oracle-Aquila | Inkling 2 Mini, SFT seed 271 | [Laplace-AI-Research/Oracle-Aquila](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila) | [`b587e1d51cb4`](https://huggingface.co/Laplace-AI-Research/Oracle-Aquila/tree/b587e1d51cb481aa8e9e5b8c5b39a0c62aa23bfb) |
+| Oracle-Altair | Aquila, RL seed 271 | [Laplace-AI-Research/Oracle-Altair](https://huggingface.co/Laplace-AI-Research/Oracle-Altair) | [`17d2236631e5`](https://huggingface.co/Laplace-AI-Research/Oracle-Altair/tree/17d2236631e57c069d5b06ed2e14d845e6ce639d) |
+| Oracle-Cygnus | Inkling 2 Mini, SFT seed 389 | [Laplace-AI-Research/Oracle-Cygnus](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus) | [`2bb6b7d689f2`](https://huggingface.co/Laplace-AI-Research/Oracle-Cygnus/tree/2bb6b7d689f2d21a6779f656f00a23ef1b09ab39) |
+| Oracle-Deneb | Cygnus, RL seed 389 | [Laplace-AI-Research/Oracle-Deneb](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb) | [`fa167f78776f`](https://huggingface.co/Laplace-AI-Research/Oracle-Deneb/tree/fa167f78776fac68cec6b12a26d06587ecfc1d0e) |
 
 : The six adapters and their Hugging Face repositories. All are Apache-2.0 rank-16 LoRA adapters for Inkling 2 Mini. Revisions are the pinned repository commits. {#tbl-models}
 

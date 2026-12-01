@@ -1,15 +1,15 @@
 # Release readiness
 
-The owner finalized release choices on November 27, 2026: **this repository and the six Oracle adapters are public.** The release covers source, report, aggregate results, disclosed fixtures and the six adapters, which are Apache-2.0. The audit baseline is `849b0165111d542ec60bd2f9efc9064e043b6083`.
+The owner finalized release choices on November 27, 2026: **this repository and the six Oracle adapters are public.** The release covers source, report, aggregate results, disclosed fixtures and the six adapters, which are Apache-2.0. On November 30, 2026 the owner added the [Oracle dataset](https://huggingface.co/datasets/Laplace-AI-Research/Oracle-Dataset) (all five panels and the teacher turns, CC-BY-4.0) to the release. The audit baseline is `849b0165111d542ec60bd2f9efc9064e043b6083`.
 
 ## Locked decisions
 
 - Code: Apache-2.0. Documentation, figures, disclosed fixture and aggregate data: CC-BY-4.0. [Licensing](licensing.md), [NOTICE](../NOTICE) and the [machine-readable policy](release-policy.json) define the exact scope. Third-party rights are not granted by assertion.
-- Included evidence: the scripted toy fixture, report, figures and aggregate scorecard. Private roots, sealed episodes/manifests, raw token traces, weights, account records and hosted handles stay excluded. The public candidate does not independently reproduce learned results; its scope is explicitly fixture and aggregate inspection.
+- Included evidence: the scripted toy fixture, report, figures and aggregate scorecard. The Oracle dataset publishes the panel files, teacher turns, manifest and design after the frozen evaluation; new results on its IID and OOD panels are not held-out results. The private seed-bank file, evaluation freeze record, raw token traces, account records and hosted handles stay excluded. The public candidate does not independently reproduce learned results; its scope is explicitly fixture and aggregate inspection.
 - Models: the six adapters are released from their separate Hugging Face repositories at the pinned revisions in the [model directory](model-directory.md), Apache-2.0 for Laplace's rights, with the base model under its own terms and use policy. Standalone adapter inference parity is unverified and is not claimed.
 - Metadata: project version 0.1.0 remains the existing software version; citation names Laplace AI Research. No release tag or DOI is created; the publication date is set at launch. The [release notes](release-notes.md) and the [System Card](https://laplaceresearch.org/oracle/system-card/) describe this exact scope. Keep existing author-history metadata; do not rewrite history for polish.
 - Website: the [release article](https://laplaceresearch.org/oracle/), [System Card](https://laplaceresearch.org/oracle/system-card/) and [Playground](https://laplaceresearch.org/playground/oracle/) are published on the Laplace Research website. Recorded demonstrations remain identified as recorded model behavior and exact calculations.
-- Publication: at launch the owner makes this repository and the six model repositories public and publishes the website release and System Card.
+- Publication: at launch the owner makes this repository, the six model repositories and the dataset repository public and publishes the website release and System Card.
 
 ## Checks and repository controls
 

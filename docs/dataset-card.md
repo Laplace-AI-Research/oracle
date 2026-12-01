@@ -1,5 +1,7 @@
 # Oracle dataset card
 
+The exact panels and teacher turns are published as [Laplace-AI-Research/Oracle-Dataset](https://huggingface.co/datasets/Laplace-AI-Research/Oracle-Dataset) on Hugging Face (`worlds` and `teacher` configurations), CC-BY-4.0 for Laplace's rights.
+
 Oracle v1 is a synthetic benchmark for budgeted binary forecasts. Worlds are generated locally by `benchmark.py` and `panels.py`; exact rational reference targets come from `reference.py`. No scraped corpus or external outcome dataset supplies these labels.
 
 | Partition | Generated worlds | Families | Evaluated worlds |
@@ -16,6 +18,6 @@ The supervised turns come from 2,000 training episodes: 1,272 purchase targets a
 
 The generator varies priors, conditional tables, fidelity, prices, labels and ordering. Separate private root banks define each partition. The panel builder rejects duplicate instance IDs and parameterized laws and checks structural OOD topology separation. Public observations contain the probability law, limits and purchased history. Seeds, hidden state, future readings, reference posteriors and realized labels stay with the scorer. The checked-in fixture scorer record is intentionally disclosed for this toy example only.
 
-Exact reproduction of the original panels requires the private roots, manifest and recorded outputs. Generating fresh roots produces a new experiment. The disclosed fixture and aggregate data in this candidate use CC-BY-4.0 for Laplace's rights. The original private dataset and roots are excluded and receive no distribution grant here. See [licensing](licensing.md).
+[Oracle-Dataset](https://huggingface.co/datasets/Laplace-AI-Research/Oracle-Dataset) contains all five panel files, the 3,315 teacher turns, the panel manifest, the experiment design and the teacher summary, each matching the SHA-256 digests in the manifest and summary. Each world record carries its seed root, so `network(family, root)` and `draw(root)` rebuild its law, readings and label. The private seed-bank file, the evaluation freeze record (it holds hosted training handles), recorded model outputs, token receipts and the tokenizer are excluded and receive no distribution grant. Generating fresh roots produces a new experiment. See [licensing](licensing.md).
 
-Limitations include a small fixed family registry, short binary tasks, explicit law disclosure, template shortcuts and unknown overlap with base-model pretraining. These data do not establish performance on natural language forecasting, causal interventions or real-world evidence. Sealed instances are excluded from this candidate and must not be described as an available public dataset.
+Limitations include a small fixed family registry, short binary tasks, explicit law disclosure, template shortcuts and unknown overlap with base-model pretraining. These data do not establish performance on natural language forecasting, causal interventions or real-world evidence. The IID and OOD panels were sealed until the frozen evaluation finished and are published after it. New results on them are not held-out results; generate fresh panels with new roots for a clean test.

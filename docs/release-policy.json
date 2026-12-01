@@ -1,7 +1,7 @@
 {
   "schema": "oracle-release-policy-v1",
   "status": "public-release",
-  "release_kind": "source-report-and-adapters",
+  "release_kind": "source-report-adapters-and-dataset",
   "code_license": "Apache-2.0",
   "documentation_license": "CC-BY-4.0",
   "included_data_license": "CC-BY-4.0",
@@ -9,14 +9,17 @@
     "examples/*.json",
     "docs/results/*.json"
   ],
+  "dataset": "Hugging Face dataset Laplace-AI-Research/Oracle-Dataset at revision 8a453469751ccbfd6c38ebd396e72349d1e2eddf: five world panels, teacher turns, manifest and design; CC-BY-4.0 for Laplace's rights",
   "model_weights": "six Hugging Face repositories at pinned revisions; Apache-2.0 for Laplace's rights; base model terms apply",
   "tokenizer_assets": "excluded",
-  "sealed_instances": "excluded",
+  "sealed_instances": "released after frozen evaluation in the Hugging Face dataset",
+  "private_seed_banks": "excluded",
+  "evaluation_freeze_record": "excluded",
   "raw_model_traces": "excluded",
   "account_records": "excluded",
   "playground": "separate website workstream owned by Devin",
   "standalone_adapter_inference": "not established; no release claim",
   "public_result_reproduction": "fixture and aggregates only; full recorded replay requires private artifacts",
-  "publication": "public at launch: this repository, the six model repositories, the website release and the System Card",
+  "publication": "public at launch: this repository, the six model repositories, the dataset repository, the website release and the System Card",
   "tag": "not created"
 }
